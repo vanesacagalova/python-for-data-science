@@ -63,3 +63,9 @@
 ## Remaining limitations
 
 - Toolbar pan/zoom and pointer interactions were not manually exercised in a live Jupyter front end; interaction callbacks were simulated programmatically, and the notebook executed with the widget backend.
+
+## Layout refinement
+
+- Moved both RangeSliders, Reset, the selected-count status, and click details into a full-width control area below the map. The USD colorbar remains beside the map, with clear vertical separation from the controls and their labels.
+- Regenerated and visually inspected `outputs/map_default.png` and `outputs/map_filtered.png`; no slider label overlaps the colorbar.
+- Re-executed all 19 notebook cells in a fresh kernel after the layout change; execution completed without errors.
